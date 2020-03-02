@@ -1,0 +1,2 @@
+
+In this assignment we are learning not only to upload content to a git repository but have it hosted live. This is very important as it gives us the student more experience with not only developing a project but bringing that project live. 
